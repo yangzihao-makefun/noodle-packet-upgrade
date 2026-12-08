@@ -1,5 +1,12 @@
 import os
 
+# The noodle upgrade: bloom the seasoning, do not just stir it.
+# Hot sesame oil wakes up the spice packet's aromatics.
+# Peanut butter gives body, chili crisp gives heat and crunch.
+# Starchy water emulsifies the sauce so it clings.
+# Lime at the end cuts the richness like a restaurant bowl.
+# One sentence, under the 180 character gate.
+
 LINE = (
     "Bloom the seasoning in hot sesame oil with peanut butter and chili "
     "crisp, toss the noodles through off-heat with starchy water and "
